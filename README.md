@@ -1,1 +1,3 @@
-# islom-buxgalteriya-hisobi-iiau.github.io
+# Islom buxgalteriya hisobi
+
+Darslikning interaktiv topşiriqlari.
